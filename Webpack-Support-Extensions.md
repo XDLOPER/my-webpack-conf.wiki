@@ -1,0 +1,16 @@
+[
+    '.ts',
+    '.tsx',
+    '.js',
+    '.jsx',
+    '.ttf',
+    '.eot',
+    '.otf',
+    '.svg',
+    '.png',
+    '.woff',
+    '.woff2',
+    '.css',
+    '.scss',
+    '.sass',
+]
